@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codes secrets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER GLOBAL ===== -->
+    <header class="page-header">
+        <h1>Codes secrets</h1>
+        <p>Encode et décode tous les codes classiques</p>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="dropdown">
+                    <a href="#">Ressources ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://sgdf.fr/ressources/#/explore/category/161">Jeux</a></li>
+                        <li><a href="enigmes.html">Énigmes</a></li>
+                        <li><a href="codes.html">Codes</a></li>
+                        <li><a href="blagues.html">Blagues</a></li>
+                        <li><a href="histoires.html">Histoires</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CONTENU ===== -->
+    <main class="page-content">
+
+        <section class="coder-section">
+
+            <h2>Générateur de Codes Secrets</h2>
+
+            <!-- TEXTE À CODER -->
+            <div class="coder-block">
+                <label for="inputText">Texte :</label>
+                <textarea id="inputText" placeholder="Tape ton texte ici..."></textarea>
+            </div>
+
+            <!-- MODE -->
+            <div class="coder-mode">
+                <label>Action :</label>
+                <label><input type="radio" name="mode" value="encode" checked> Coder</label>
+                <label><input type="radio" name="mode" value="decode"> Décoder</label>
+            </div>
+
+            <!-- CHOIX DU CODE -->
+            <div class="coder-select-block">
+                <label for="codeType">Choisir un code :</label>
+                <select id="codeType">
+                    <option value="cesar">César</option>
+                    <option value="avocette">Avocette</option>
+                    <option value="cassis">Cassis</option>
+                    <option value="cassette">Cassette</option>
+                    <option value="vigenere">Vigenère</option>
+                    <option value="morse">Morse</option>
+                    <option value="templier">Templier</option>
+                    <option value="pigpen">Pigpen</option>
+                    <option value="semaphore">Sémaphore</option>
+                </select>
+
+                <!-- Option César -->
+                <div id="cesar-shift-block" class="hidden">
+                    <label for="cesarShift">Décalage :</label>
+                    <input type="number" id="cesarShift" min="1" max="25" value="3">
+                </div>
+
+                <!-- Option Vigenère -->
+                <div id="vigenere-key-block" class="hidden">
+                    <label for="vigenereKey">Clé :</label>
+                    <input type="text" id="vigenereKey" placeholder="Mot clé">
+                </div>
+            </div>
+
+            <!-- BOUTON CODER -->
+            <button id="convertBtn" class="button">Coder</button>
+
+            <!-- RÉSULTAT -->
+            <div class="coder-block">
+                <label for="outputText">Résultat :</label>
+                <textarea id="outputText" readonly></textarea>
+            </div>
+
+            <!-- COPIER -->
+            <button id="copyBtn" class="button copy-button">Copier le résultat</button>
+
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2025 - DOPAP | Projet de licence</p>
+        <p>
+            <a href="presentation.html">À propos</a> • 
+            <a href="contact.html">Contact</a> • 
+            <a href="mentions.html">Mentions légales</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
